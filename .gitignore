@@ -1,0 +1,18 @@
+node_modules/
+dist/
+*.exe
+*.o
+*.obj
+*.log
+hello.cpp
+.DS_Store
+.vscode/
+
+# Unreadable OneDrive placeholders left by the failed source recovery
+public/
+src/components/
+src/constants/
+src/hooks/
+src/three/
+src/utils/
+src/{constants,utils,three,hooks,components/
