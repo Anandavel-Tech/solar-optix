@@ -4,6 +4,10 @@ Solar Optix is a responsive residential solar sizing dashboard. It estimates the
 
 The repository also includes a standalone C++ console calculator using the same core sizing approach.
 
+## Live Demo
+
+[Open Solar Optix](https://anandavel-tech.github.io/solar-optix/)
+
 ## Features
 
 - Live solar array sizing
