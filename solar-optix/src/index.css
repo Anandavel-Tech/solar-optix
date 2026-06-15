@@ -1,0 +1,149 @@
+/* ═══════════════════════════════════════════════════
+   SOLAR_OPTIX — Global Styles
+═══════════════════════════════════════════════════ */
+
+:root {
+  /* Brand Colors */
+  --col-bg:        #060a10;
+  --col-bg2:       #030710;
+  --col-bg3:       #020508;
+  --col-border:    #0a1820;
+  --col-border2:   #0d2535;
+
+  --col-cyan:      #00e8d5;
+  --col-cyan-dim:  #00c8b8;
+  --col-green:     #00ff88;
+  --col-blue:      #00c8ff;
+  --col-gold:      #ffcc44;
+  --col-red:       #ff4444;
+  --col-orange:    #ff6644;
+
+  --col-text:      #b8d8e8;
+  --col-text-dim:  #1e4060;
+  --col-text-mid:  #8ab8c8;
+
+  /* Typography */
+  --font-mono:     'Share Tech Mono', 'Courier New', monospace;
+  --font-display:  'Rajdhani', 'Arial Narrow', sans-serif;
+
+  /* Spacing */
+  --sp-xs: 4px;
+  --sp-sm: 8px;
+  --sp-md: 16px;
+  --sp-lg: 24px;
+
+  /* Transitions */
+  --tr-fast: 0.15s ease;
+  --tr-med:  0.3s ease;
+}
+
+/* Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: var(--font-mono);
+  background: var(--col-bg);
+  color: var(--col-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  font-size: 18px; /* Increased font size for better visibility */
+}
+
+/* Adjust font size for headings */
+h1, h2, h3, h4, h5, h6 {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+/* Adjust font size for paragraphs */
+p {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+::-webkit-scrollbar-track {
+  background: var(--col-bg3);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 232, 213, 0.2);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 232, 213, 0.4);
+}
+
+/* Number input arrows */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  opacity: 0.2;
+}
+
+/* Animations */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scanline {
+  0%   { top: -5%; opacity: 0; }
+  10%  { opacity: 0.08; }
+  90%  { opacity: 0.08; }
+  100% { top: 105%; opacity: 0; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(0, 232, 213, 0.3); }
+  50%       { box-shadow: 0 0 20px rgba(0, 232, 213, 0.6); }
+}
+
+/* Utility classes */
+.fade-in {
+  animation: fadeIn 0.2s ease;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Button base reset */
+button {
+  font-family: var(--font-mono);
+  cursor: pointer;
+}
+
+/* Input base reset */
+input, select {
+  font-family: var(--font-mono);
+}
+
+/* Three.js canvas */
+canvas {
+  display: block;
+}
