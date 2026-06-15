@@ -8,6 +8,16 @@ The repository also includes a standalone C++ console calculator using the same 
 
 [Open Solar Optix](https://anandavel-tech.github.io/solar-optix/)
 
+## Project Screenshots
+
+### Interactive 3D Dashboard
+
+[![Solar Optix interactive 3D dashboard](docs/solar-optix-dashboard.png)](https://anandavel-tech.github.io/solar-optix/)
+
+### Parametric Design Controls
+
+[![Solar Optix parametric design controls](docs/solar-optix-design-controls.png)](https://anandavel-tech.github.io/solar-optix/)
+
 ## Features
 
 - Live solar array sizing
